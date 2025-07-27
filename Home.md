@@ -92,6 +92,8 @@ Here’s a simple step-by-step guide you can follow each time you're working on 
 - `git log` – Show commit history.  
 - `git log --oneline` – Condensed commit history.
 
+
+
 ---
 
 # 🎫 GitHub Tickets (Issues) – What & How
@@ -128,3 +130,71 @@ GitHub tickets (also called **Issues**) are used to track tasks, bugs, feature r
 - Break down big features into smaller tickets.  
 - Use checklists `- [ ]` to track sub-tasks.  
 - Prioritise using labels or project boards.
+
+---
+
+# 🧰 Installation – What to Install in Terminal
+
+To get your development environment ready, here are some common terminal commands you'll likely need. These make sure everyone has the same setup to run the project smoothly.
+
+## 🔧 Required Tools
+
+### 1. **Node.js** and **npm**
+
+Make sure Node.js (which includes npm) is installed:
+
+```bash
+node -v
+npm -v
+```
+
+If not installed, download it from [nodejs.org](https://nodejs.org/) or use a version manager like `nvm`.
+
+### 2. **pnpm** (Instead of npm/yarn)
+
+We’re using `pnpm` as our package manager for faster and more efficient installs.
+
+Install it globally:
+
+```bash
+npm install -g pnpm
+```
+
+Check it’s installed:
+
+```bash
+pnpm -v
+```
+
+## ⚙️ Project Setup
+
+After you’ve cloned the repo, install dependencies:
+
+```bash
+pnpm install
+```
+
+## 🚀 Running the Dev Server
+
+Start the development server with:
+
+```bash
+pnpm dev
+```
+
+## 🧪 (Optional) Useful Dev Tools
+
+Here are some extra tools that might help:
+
+- **ESLint**: Code linter for consistent code.
+- **Prettier**: Code formatter.
+- **VS Code Extensions**:  
+  - Tailwind CSS IntelliSense  
+  - ESLint  
+  - Prettier  
+
+If needed, install ESLint and Prettier with:
+
+```bash
+pnpm add -D eslint prettier
+```
