@@ -6,6 +6,12 @@ This is where you can find links and quick tips!
 
 ---
 
+# 📝 WDCC x SESA Hackathon Details
+
+[Information Canva Link](https://www.canva.com/design/DAGs8P_EgZ8/RFRD3hn5aqmwpy3zdmXWZw/view?utm_content=DAGs8P_EgZ8&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h30a46382ed#9)
+
+---
+
 # 🎨 Design
 
 Here's the link to the [WDCCxSESA Hackathon Figma Design](https://www.figma.com/design/8SIyuUGWTrjYwenaOzvgXe/WDCCxSESA-Hackathon?node-id=0-1&t=8uXbqITUoxp0f9vL-1)
