@@ -18,6 +18,12 @@ Here's the link to the [WDCCxSESA Hackathon Figma Design](https://www.figma.com/
 
 ---
 
+# 📦 Custom Shapes Generator
+
+Here's the link to the [Fancy Border Radius Generator](https://9elements.github.io/fancy-border-radius/#30.29.24.30--.)
+
+---
+
 # 🔗 Help Links
 
 Here are some helpful links for documentation and others.
